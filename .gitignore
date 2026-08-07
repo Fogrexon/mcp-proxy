@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tgz
+.DS_Store
+.env
+.env.*
+*.log
+mcp.config.json
+mcp-proxy.config.json
+.mcp-proxy.json
+sdk/python/.venv/
+__pycache__/
+*.pyc
+.python-version

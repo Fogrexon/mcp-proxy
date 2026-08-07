@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "demo": {
+      "command": "npx",
+      "args": ["tsx", "src/demo-server.ts"],
+      "cwd": "."
+    }
+  }
+}
